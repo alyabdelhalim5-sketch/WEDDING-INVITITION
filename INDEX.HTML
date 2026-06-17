@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmed & Sarah | Wedding Invitation</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animation Library CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Luxury Loading Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-rings">
+                <i class="fa-solid fa-ring"></i>
+                <i class="fa-solid fa-ring"></i>
+            </div>
+            <h2>A & S</h2>
+            <p>Loading our story...</p>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Background Music & Floating Toggle -->
+    <audio id="wedding-music" loop>
+        <source src="assets/music/wedding.mp3" type="audio/mpeg">
+    </audio>
+    <button id="music-toggle" class="glass-btn">
+        <i class="fa-solid fa-music"></i>
+    </button>
+
+    <!-- Floating Particles Container -->
+    <div id="particles-container"></div>
+
+    <!-- SECTION 1: HERO / WELCOME SCREEN -->
+    <section id="hero" class="parallax-bg">
+        <div class="hero-overlay"></div>
+        <div class="hero-content" data-aos="zoom-in" data-aos-duration="2000">
+            <div class="rings-animation">
+                <i class="fa-solid fa-ring"></i>
+            </div>
+            <h1 class="couple-names">Ahmed & Sarah</h1>
+            <p class="subtitle">Together Forever</p>
+            
+            <div class="countdown-container glass">
+                <div class="time-box"><span id="days">00</span><p>Days</p></div>
+                <div class="time-box"><span id="hours">00</span><p>Hours</p></div>
+                <div class="time-box"><span id="minutes">00</span><p>Minutes</p></div>
+                <div class="time-box"><span id="seconds">00</span><p>Seconds</p></div>
+            </div>
+            
+            <button id="open-invitation" class="btn-primary">
+                Open Invitation <i class="fa-solid fa-heart"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- SECTION 2: WELCOME MESSAGE & QURAN VERSE -->
+    <section id="message" class="section-padding">
+        <div class="container glass-card" data-aos="fade-up" data-aos-duration="1500">
+            <div class="golden-border">
+                <div class="ornament top-ornament"></div>
+                <p class="english-message">
+                    "With great joy and love, we invite you to celebrate our wedding and share this unforgettable moment with us."
+                </p>
+                <div class="divider"></div>
+                <p class="quran-verse">
+                    "ومن آياته أن خلق لكم من أنفسكم أزواجًا لتسكنوا إليها"
+                </p>
+                <div class="ornament bottom-ornament"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: COUPLE GALLERY -->
+    <section id="gallery" class="section-padding bg-gradient">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Our Memories</h2>
+            <div class="masonry-grid">
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/images/bride.jpg" alt="The Bride" class="gallery-img">
+                    <div class="img-overlay"><i class="fa-solid fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/images/groom.jpg" alt="The Groom" class="gallery-img">
+                    <div class="img-overlay"><i class="fa-solid fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="assets/images/gallery1.jpg" alt="Gallery 1" class="gallery-img">
+                    <div class="img-overlay"><i class="fa-solid fa-expand"></i></div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="assets/images/gallery2.jpg" alt="Gallery 2" class="gallery-img">
+                    <div class="img-overlay"><i class="fa-solid fa-expand"></i></div>
+                </div>
+            
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <!-- SECTION 4: WEDDING DETAILS -->
+    <section id="details" class="section-padding">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">The Details</h2>
+            <div class="timeline">
+                <div class="timeline-item glass-card" data-aos="fade-right">
+                    <div class="timeline-icon"><i class="fa-regular fa-calendar"></i></div>
+                    <h3>Wedding Date</h3>
+                    <p>20 December 2026</p>
+                </div>
+                <div class="timeline-item glass-card" data-aos="fade-up">
+                    <div class="timeline-icon"><i class="fa-regular fa-clock"></i></div>
+                    <h3>Time</h3>
+                    <p>7:00 PM</p>
+                </div>
+                <div class="timeline-item glass-card" data-aos="fade-left">
+                    <div class="timeline-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <h3>Venue</h3>
+                    <p>Royal Palace Hall</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: LOCATION & MAP -->
+    <section id="location" class="section-padding bg-gradient">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Location</h2>
+            <div class="map-container glass-card" data-aos="zoom-in">
+                <div class="map-placeholder">
+                    <i class="fa-solid fa-map-location-dot animated-pin"></i>
+                    <p>Royal Palace Hall Map</p>
+                </div>
+                <div class="address-details">
+                    <p>123 Luxury Avenue, Elegance District, City</p>
+                    <a href="https://maps.google.com" target="_blank" class="btn-secondary">
+                        Open in Google Maps <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: FINAL MESSAGE & QR CODE -->
+    <section id="qr-section" class="section-padding parallax-bg-2">
+        <div class="rsvp-overlay"></div>
+        <div class="container" style="position: relative; z-index: 2;">
+            <div class="glass-card" data-aos="zoom-in" data-aos-duration="1500">
+                <h2 class="arabic-message">"We'll be waiting for you... the joy won't be complete without you."</h2>
+                
+                <div class="qr-container">
+                    <div class="qr-frame">
+                        <!-- مسار صورة الـ QR Code -->
+                        <img src="assets/images/qr-code.png" alt="QR Code" class="qr-image">
+                        <div class="qr-scan-line"></div>
+                    </div>
+                    <p class="qr-hint">your invitition</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Ahmed & Sarah. All rights reserved.</p>
+        <div class="footer-hearts">
+            <i class="fa-solid fa-heart"></i>
+            <i class="fa-solid fa-heart"></i>
+            <i class="fa-solid fa-heart"></i>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
